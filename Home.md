@@ -15,5 +15,6 @@ Some important links:
 * https://arxiv.org/abs/2004.12158
 * https://towardsdatascience.com/using-nlp-to-understand-laws-95278624ae5
 * https://colab.research.google.com/drive/16jJiKG72KHQprMihn0-_qebncjjWagSl?usp=sharing (web scraping)
+* https://deepnote.com/project/Privacy-Protector-3mSU6XkyRb-OzpftTbhDfg/%2Fprivacy_policy_predictor.ipynb
 * https://towardsdatascience.com/create-a-complete-machine-learning-web-application-using-react-and-flask-859340bddb33
 * https://towardsdatascience.com/how-to-collect-data-from-any-website-cb8fad9e9ec5
